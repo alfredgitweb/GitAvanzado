@@ -9,6 +9,11 @@ public class CalculadoraPrecios {
 		return precio + calcularIVA(precio);
 	}
 	
+	public static double calcularTotalCompra(double precioUnitario, int cantidad) {
+		double total = precioUnitario * cantidad;
+		return total;
+	}
+	
 	public static double aplicarDescuento(double precio, double descuento) {
 		precio -= (precio*(descuento/100)); 
 		return precio;
@@ -20,6 +25,8 @@ public class CalculadoraPrecios {
 		System.out.println("IVA: " + calcularIVA(precio));
 		System.out.println("Precio final: " +
 		calcularPrecioFinal(precio));
+		System.out.println(aplicarDescuento(100, 10));
+		System.out.println(calcularTotalCompra(25, 4));
 	}
 	
 	

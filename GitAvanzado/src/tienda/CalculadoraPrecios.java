@@ -7,7 +7,7 @@ public class CalculadoraPrecios {
 	}
 	
 	public static double calcularIVA(double precio) {
-		 return precio * 0.50;
+		 return precio * 0.21;
 	}
 	
 	public static double calcularPrecioFinal(double precio) {

@@ -1,6 +1,11 @@
 package tienda;
 
 public class CalculadoraPrecios {
+
+	public static void mostrarBienvenida() {
+ 		System.out.println("Bienvenido a nuestra tienda");
+	}
+	
 	public static double calcularIVA(double precio) {
 		 return precio * 0.21;
 	}

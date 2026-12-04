@@ -10,6 +10,12 @@ public class CalculadoraPrecios {
 		 return precio * 0.21;
 	}
 	
+	public static double calcularGastosEnvio(double precio) {
+		double envio = 5;
+		precio += envio;
+		return precio;
+	}
+	
 	public static double calcularPrecioFinal(double precio) {
 		return precio + calcularIVA(precio);
 	}

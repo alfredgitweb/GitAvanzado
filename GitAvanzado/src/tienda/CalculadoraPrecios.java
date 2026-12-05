@@ -15,6 +15,13 @@ public class CalculadoraPrecios {
 		return precio;
 	}
 	
+	public static double calcularGastosEnvio(double importe) {
+		double envio = 0;
+		if(!(importe >= 50))
+			envio = 5;
+		return envio;
+	}
+	
 	public static double calcularPrecioFinal(double precio) {
 		return precio + calcularIVA(precio);
 	}
@@ -37,6 +44,7 @@ public class CalculadoraPrecios {
 		calcularPrecioFinal(precio));
 		System.out.println(aplicarDescuento(100, 10));
 		System.out.println(calcularTotalCompra(25, 4));
+		System.out.println(calcularGastosEnvio(30));
 	}
 	
 	
